@@ -18,7 +18,7 @@ export default function HomePage() {
           Software Engineer Placement Roadmap
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-          Everything you need for fresher SDE placements — DSA, CS fundamentals, projects, LLD, HLD and interviews.
+          A blueprint of what to study for fresher SDE placements — DSA, CS fundamentals, projects, LLD, HLD and interviews. Not a textbook.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Button asChild size="lg">
@@ -29,6 +29,12 @@ export default function HomePage() {
           <Button asChild size="lg" variant="outline">
             <Link href="/roadmap">View Curriculum</Link>
           </Button>
+        </div>
+
+        <div className="mt-8 max-w-2xl rounded-xl border bg-muted/40 px-4 py-3 text-sm leading-relaxed text-muted-foreground">
+          <p>
+            <span className="font-medium text-foreground">Stuck on a topic?</span> Paste the title and the short definition into ChatGPT, Claude, or Gemini and ask for one example in plain language. This site tells you <span className="text-foreground">what</span> to cover. An LLM can help you <span className="text-foreground">understand</span> it. Then come back and solve the problem yourself — that part does not get outsourced.
+          </p>
         </div>
 
         <div className="mt-14 overflow-x-auto">
@@ -63,7 +69,7 @@ export default function HomePage() {
       <section className="mx-auto max-w-6xl px-4 py-16">
         <h2 className="text-2xl font-semibold tracking-tight">Tell me exactly what to learn</h2>
         <p className="mt-2 max-w-2xl text-muted-foreground">
-          Each topic points at one best existing resource. We do not rewrite textbooks.
+          Each topic is a short definition plus the best existing links. We do not rewrite textbooks — if you need a longer explanation, prompt an LLM with the topic, then return here.
         </p>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {PHASES.map((p) => (
